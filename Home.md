@@ -1,6 +1,15 @@
 HOP Health Oracle Protocol
 
 
+|| HOP  | DML  |  BentoBox-DS | BeeBee  |
+|---|---|---|---|---|
+|March 2024|  Bring in python(script/enscrip.)| Ptop Share linear regression 'weights'  | Upload and NXPs return | Test gpt4all integration |
+| April 2024 | update SafeFlow  | proof of work challenge | final structure save contracts | suggest queries/code  |
+| May 2024 | update SafeFflow  | test proof of Work  |  How chat, spaces, diary, media how to build own | fine tune |
+| June 2024 | Test SafeFlow  | Autogression ML models  | Automation review | Many agents |
+| 3/4 2024 |   | Evolution of autogression  |   |  |
+| 4/4 2024|   | fine tune LLM, NN, all models  |   |   |
+
 || HOP  | HOP2  |  BentoBox-DS | BeeBee  |
 |---|---|---|---|---|
 |April 2023|  brings together SafeFlow Network Library BeeBee(AI) and Holepunch PtoP Data Infrastructure|   | Non-coding tools add data, build boards  | -  |
