@@ -1,6 +1,16 @@
 HOP
 
 V1 - early alpha
-| Name      | Description | Components |
+| Name      | Description | Repository |
 | ----------- | ----------- |--------|
-| Peerlink      | non-modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work.  Imported network library       | Peerlink rounting, SafeFlow, Hypercore |
+| Peerlink      | non-modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work.  Imported network library       | Peerlink rounting, SafeFlow (node-safeflow, Hypercore |
+
+V2 - current alpha
+| Name      | Description | Repository |
+| ----------- | ----------- |--------|
+| HOP      | modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work. HOP-learn  DML, LLM/python compute Blind first, then NXP. Network Library(new integrated)       | HOP, HOP-messages, HOP-library, HOP-learn, HOlepunch-HOP, Hop-Query-Builder, BeeBee-ai, HOP-DML, |
+
+V3 - Beta  canditate for release (guarantee compatibilty going forward)
+| Name      | Description | Repository |
+| ----------- | ----------- |--------|
+| HOP      | modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work. Schnorr signatures Search index for querying knowledge (library), Rebuild RUST?  WASM?  Dynamic import system in ECS (safeflow)      | HOP, HOP-messages, HOP-library, HOP-learn, HOlepunch-HOP, Hop-Query-Builder, BeeBee-ai, HOP-DML, |
