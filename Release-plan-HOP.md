@@ -17,6 +17,6 @@ V3 - Beta  canditate for release (guarantee compatibilty going forward)
 
 
 V2 Modules
-| Messages      | SafeFlow | HOP-Learn | Network |
-| ----------- | ----------- |--------|---------|
-| Router, verify, validate, prioritise | data loop, compute loop (nodejs, python) Stages | beebee (NLP), LLM connect, R(hop-ragadd, prompt engineer, Quantize | PtoP network, datastore (holepunch, others) | 
+| Messages      | SafeFlow | Library | HOP-Learn | Network |
+| ----------- | ----------- |--------|---------|---------|
+| Router, verify, validate, prioritise | data loop, compute loop (nodejs, python) Stages | Library utility to create blind and NXP (network experiment) structures of Modules and Reference Contracts | beebee (NLP), LLM connect, R(hop-ragadd, prompt engineer, Quantize | PtoP network, datastore (holepunch, others) | 
