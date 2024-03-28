@@ -13,7 +13,7 @@ V2 - current alpha
 V3 - Beta  canditate for release (guarantee compatibilty going forward)
 | Name      | Description | Repository |
 | ----------- | ----------- |--------|
-| HOP      | modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work. Schnorr signatures Search index for querying knowledge (library), Rebuild RUST?  WASM?  Dynamic import system in ECS (safeflow)      | HOP, HOP-messages, HOP-library, HOP-learn, HOlepunch-HOP, Hop-Query-Builder, BeeBee-ai, HOP-DML, |
+| HOP      | modular protocol, route messages, compute and return data for visualisation. Produces KBLedger and proof of work. Schnorr signatures Search index for querying knowledge (library), Rebuild RUST?  WASM? BITVM?  Dynamic import system in ECS (safeflow)      | HOP, HOP-messages, HOP-library, HOP-learn, HOlepunch-HOP, Hop-Query-Builder, BeeBee-ai, HOP-DML, |
 
 
 V2 Modules
