@@ -5,7 +5,7 @@ Next milestone Beta December 2nd 2024
 || HOP  | DML  |  BentoBox-DS | BeeBee  |
 |---|---|---|---|---|
 |Aug 2024 | prepare compute (opt)'codes' | review flow logic  | intro. bentoCues | Decide learning style |
-| Sept 2024 |   |  |  |   |
+| Sept 2024 | statistics compute  | select ML algorithm  | upgrade blind data to NetworkBoard | decide learning  |
 | Oct 2024 |  |  | |  |
 | Nov 2024 | |   |  |  |
 | December 2024 | multi-compute codes/flows  | first implementation  |   |  |
