@@ -6,8 +6,8 @@ Next milestone Beta December 2nd 2024
 |---|---|---|---|---|
 |Aug 2024 | prepare compute (opt)'codes' | review flow logic  | intro. bentoCues | Decide learning style |
 | Sept 2024 | statistics compute  | select ML algorithm  | upgrade blind data to NetworkBoard | decide learning  |
-| Oct 2024 |  |  | |  |
-| Nov 2024 | |   |  |  |
+| Oct 2024 | supporting flows for DML | two peers learning | UX for keeping tabs on DML | flows to learning |
+| Nov 2024 | testing | testing  | testing | testing |
 | December 2024 | multi-compute codes/flows  | first implementation  |   |  |
 | first 1/4 2025| back compatibility  | prove / audit / evidence / safety | respond to peers feedback  | learning integrated  |
 
