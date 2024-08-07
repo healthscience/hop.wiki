@@ -1,5 +1,21 @@
 HOP Health Oracle Protocol
 
+Next milestone Beta December 2nd 2024
+
+|| HOP  | DML  |  BentoBox-DS | BeeBee  |
+|---|---|---|---|---|
+|Aug 2024| a | b  | c | d |
+| Sept 2024 |   |  |  |   |
+| Oct 2024 |  |  | |  |
+| Nov 2024 | |   |  |  |
+| December 2024 |   |   |   |  |
+| first 1/4 2025|   |  |   |   |
+
+
+
+
+
+Alpha II release 4 August 2024
 
 || HOP  | DML  |  BentoBox-DS | BeeBee  |
 |---|---|---|---|---|
