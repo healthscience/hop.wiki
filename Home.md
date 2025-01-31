@@ -1,6 +1,15 @@
 HOP Health Oracle Protocol
 
-Next milestone Beta December 2nd 2024
+Next milestone Beta February 4nd 2025   -- backward compatibilty release last 1/4 2025?
+
+|| HOP  | DML  |  BentoBox-DS | BeeBee  |
+|---|---|---|---|---|
+| Feb 2025 | BETA tools | march  | Human tools | Basic |
+| March 2025 | BETA beebee  | beebee agent connect to LLM, EL  | integrate beebee agent with tools  |
+| April 2025 | BETA DML | ptop machine learning protocol | besearch flows | automate flows |
+| 2nd half 2025 | RELEASE | DML protocol | Self create | Agentic oracle |
+
+Next milestone Beta December 2nd 2024, got close 4th Feb. 2025
 
 || HOP  | DML  |  BentoBox-DS | BeeBee  |
 |---|---|---|---|---|
